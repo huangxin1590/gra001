@@ -1,0 +1,12 @@
+# === graphify ===
+graphify-out/graph.html
+graphify-out/cost.json
+graphify-out/.graphify_*
+graphify-out/.prompts/
+graphify-out/.needs_update
+
+# === openspec ===
+# 全部进仓库，不需要额外规则
+
+# === superpowers ===
+# 全在 ~/.claude/，不在项目内

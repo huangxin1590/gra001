@@ -1,0 +1,62 @@
+{
+  "D:\\code\\gra\\test001\\.claude\\settings.json": {
+    "mtime": 1779185089.635694,
+    "ast_hash": "5d6ecd96cf065b16e8bb9fbf5d7d8f0d",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\scripts\\setup-ai-tools.sh": {
+    "mtime": 1779185047.6097977,
+    "ast_hash": "95c9c2a413bdf8bef66b3029d96ae1c3",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\CLAUDE.md": {
+    "mtime": 1779185089.633606,
+    "ast_hash": "8a6643a420fdad6bfb583523bc6cef16",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\commands\\opsx\\apply.md": {
+    "mtime": 1779185212.9107301,
+    "ast_hash": "1678894a7cfd1ea31917ed6ebeabc11b",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\commands\\opsx\\archive.md": {
+    "mtime": 1779185212.9107301,
+    "ast_hash": "622fed432675ead218192e24f3343e19",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\commands\\opsx\\explore.md": {
+    "mtime": 1779185212.9107301,
+    "ast_hash": "bca6fe1d095ba5a832abed55072b9def",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\commands\\opsx\\propose.md": {
+    "mtime": 1779185212.9107301,
+    "ast_hash": "0997adc1ed0af0a068544bc87a177770",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\skills\\openspec-apply-change\\SKILL.md": {
+    "mtime": 1779185212.9052837,
+    "ast_hash": "113ad4a13c30634311141d6dadcc0464",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\skills\\openspec-archive-change\\SKILL.md": {
+    "mtime": 1779185212.9107301,
+    "ast_hash": "f010cb3292d101742592bcad1abfe762",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\skills\\openspec-explore\\SKILL.md": {
+    "mtime": 1779185212.9052837,
+    "ast_hash": "d160105373f4fe54bfbe1790b343c51b",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\.claude\\skills\\openspec-propose\\SKILL.md": {
+    "mtime": 1779185212.9107301,
+    "ast_hash": "0753f4a4ce92da2b27bef07c994bef17",
+    "semantic_hash": ""
+  },
+  "D:\\code\\gra\\test001\\openspec\\config.yaml": {
+    "mtime": 1779185212.9107301,
+    "ast_hash": "9e3e7672b387a282583011181ab35f9a",
+    "semantic_hash": ""
+  }
+}

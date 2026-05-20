@@ -1,0 +1,3 @@
+graphify-out/graph.json       merge=ours
+graphify-out/manifest.json    merge=ours
+graphify-out/cache/**         merge=union

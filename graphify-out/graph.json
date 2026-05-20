@@ -1,0 +1,1211 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "settings.json",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L1",
+      "id": "claude_settings_json",
+      "community": 11,
+      "norm_label": "settings.json"
+    },
+    {
+      "label": "hooks",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L2",
+      "id": "claude_settings_hooks",
+      "community": 11,
+      "norm_label": "hooks"
+    },
+    {
+      "label": "PreToolUse",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L3",
+      "id": "claude_settings_hooks_pretooluse",
+      "community": 11,
+      "norm_label": "pretooluse"
+    },
+    {
+      "label": "setup-ai-tools.sh",
+      "file_type": "code",
+      "source_file": "scripts/setup-ai-tools.sh",
+      "source_location": "L1",
+      "id": "scripts_setup_ai_tools_sh",
+      "community": 13,
+      "norm_label": "setup-ai-tools.sh"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "claude_md",
+      "community": 12,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "graphify",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "test001_claude_graphify",
+      "community": 12,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "apply.md",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L1",
+      "id": "claude_commands_opsx_apply_md",
+      "community": 3,
+      "norm_label": "apply.md"
+    },
+    {
+      "label": "code:bash (openspec status --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L24",
+      "id": "opsx_apply_codeblock_1",
+      "community": 3,
+      "norm_label": "code:bash (openspec status --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:bash (openspec instructions apply --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L33",
+      "id": "opsx_apply_codeblock_2",
+      "community": 3,
+      "norm_label": "code:bash (openspec instructions apply --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:block3 (## Implementing: <change-name> (schema: <schema-name>))",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L88",
+      "id": "opsx_apply_codeblock_3",
+      "community": 3,
+      "norm_label": "code:block3 (## implementing: <change-name> (schema: <schema-name>))"
+    },
+    {
+      "label": "code:block4 (## Implementation Complete)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L102",
+      "id": "opsx_apply_codeblock_4",
+      "community": 3,
+      "norm_label": "code:block4 (## implementation complete)"
+    },
+    {
+      "label": "code:block5 (## Implementation Paused)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L119",
+      "id": "opsx_apply_codeblock_5",
+      "community": 3,
+      "norm_label": "code:block5 (## implementation paused)"
+    },
+    {
+      "label": "archive.md",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L1",
+      "id": "claude_commands_opsx_archive_md",
+      "community": 1,
+      "norm_label": "archive.md"
+    },
+    {
+      "label": "code:bash (mkdir -p openspec/changes/archive)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L67",
+      "id": "opsx_archive_codeblock_1",
+      "community": 1,
+      "norm_label": "code:bash (mkdir -p openspec/changes/archive)"
+    },
+    {
+      "label": "code:bash (mv openspec/changes/<name> openspec/changes/archive/YYYY-MM-)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L77",
+      "id": "opsx_archive_codeblock_2",
+      "community": 1,
+      "norm_label": "code:bash (mv openspec/changes/<name> openspec/changes/archive/yyyy-mm-)"
+    },
+    {
+      "label": "code:block3 (## Archive Complete)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L92",
+      "id": "opsx_archive_codeblock_3",
+      "community": 1,
+      "norm_label": "code:block3 (## archive complete)"
+    },
+    {
+      "label": "code:block4 (## Archive Complete)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L105",
+      "id": "opsx_archive_codeblock_4",
+      "community": 1,
+      "norm_label": "code:block4 (## archive complete)"
+    },
+    {
+      "label": "code:block5 (## Archive Complete (with warnings))",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L118",
+      "id": "opsx_archive_codeblock_5",
+      "community": 1,
+      "norm_label": "code:block5 (## archive complete (with warnings))"
+    },
+    {
+      "label": "code:block6 (## Archive Failed)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L136",
+      "id": "opsx_archive_codeblock_6",
+      "community": 1,
+      "norm_label": "code:block6 (## archive failed)"
+    },
+    {
+      "label": "explore.md",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L1",
+      "id": "claude_commands_opsx_explore_md",
+      "community": 2,
+      "norm_label": "explore.md"
+    },
+    {
+      "label": "The Stance",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L23",
+      "id": "opsx_explore_the_stance",
+      "community": 2,
+      "norm_label": "the stance"
+    },
+    {
+      "label": "What You Might Do",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L34",
+      "id": "opsx_explore_what_you_might_do",
+      "community": 2,
+      "norm_label": "what you might do"
+    },
+    {
+      "label": "code:block1 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L57",
+      "id": "opsx_explore_codeblock_1",
+      "community": 2,
+      "norm_label": "code:block1 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)"
+    },
+    {
+      "label": "OpenSpec Awareness",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L81",
+      "id": "opsx_explore_openspec_awareness",
+      "community": 9,
+      "norm_label": "openspec awareness"
+    },
+    {
+      "label": "Check for context",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L85",
+      "id": "opsx_explore_check_for_context",
+      "community": 9,
+      "norm_label": "check for context"
+    },
+    {
+      "label": "code:bash (openspec list --json)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L88",
+      "id": "opsx_explore_codeblock_2",
+      "community": 9,
+      "norm_label": "code:bash (openspec list --json)"
+    },
+    {
+      "label": "When no change exists",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L99",
+      "id": "opsx_explore_when_no_change_exists",
+      "community": 9,
+      "norm_label": "when no change exists"
+    },
+    {
+      "label": "When a change exists",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L106",
+      "id": "opsx_explore_when_a_change_exists",
+      "community": 9,
+      "norm_label": "when a change exists"
+    },
+    {
+      "label": "What You Don't Have To Do",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L140",
+      "id": "opsx_explore_what_you_don_t_have_to_do",
+      "community": 2,
+      "norm_label": "what you don't have to do"
+    },
+    {
+      "label": "Ending Discovery",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L151",
+      "id": "opsx_explore_ending_discovery",
+      "community": 2,
+      "norm_label": "ending discovery"
+    },
+    {
+      "label": "Guardrails",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L164",
+      "id": "opsx_explore_guardrails",
+      "community": 2,
+      "norm_label": "guardrails"
+    },
+    {
+      "label": "propose.md",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L1",
+      "id": "claude_commands_opsx_propose_md",
+      "community": 5,
+      "norm_label": "propose.md"
+    },
+    {
+      "label": "code:bash (openspec new change \"<name>\")",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L33",
+      "id": "opsx_propose_codeblock_1",
+      "community": 5,
+      "norm_label": "code:bash (openspec new change \"<name>\")"
+    },
+    {
+      "label": "code:bash (openspec status --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L39",
+      "id": "opsx_propose_codeblock_2",
+      "community": 5,
+      "norm_label": "code:bash (openspec status --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:bash (openspec instructions <artifact-id> --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L54",
+      "id": "opsx_propose_codeblock_3",
+      "community": 5,
+      "norm_label": "code:bash (openspec instructions <artifact-id> --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:bash (openspec status --change \"<name>\")",
+      "file_type": "document",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L79",
+      "id": "opsx_propose_codeblock_4",
+      "community": 5,
+      "norm_label": "code:bash (openspec status --change \"<name>\")"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_openspec_apply_change_skill_md",
+      "community": 4,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "code:bash (openspec status --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L28",
+      "id": "openspec_apply_change_skill_codeblock_1",
+      "community": 4,
+      "norm_label": "code:bash (openspec status --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:bash (openspec instructions apply --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L37",
+      "id": "openspec_apply_change_skill_codeblock_2",
+      "community": 4,
+      "norm_label": "code:bash (openspec instructions apply --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:block3 (## Implementing: <change-name> (schema: <schema-name>))",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L92",
+      "id": "openspec_apply_change_skill_codeblock_3",
+      "community": 4,
+      "norm_label": "code:block3 (## implementing: <change-name> (schema: <schema-name>))"
+    },
+    {
+      "label": "code:block4 (## Implementation Complete)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L106",
+      "id": "openspec_apply_change_skill_codeblock_4",
+      "community": 4,
+      "norm_label": "code:block4 (## implementation complete)"
+    },
+    {
+      "label": "code:block5 (## Implementation Paused)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L123",
+      "id": "openspec_apply_change_skill_codeblock_5",
+      "community": 4,
+      "norm_label": "code:block5 (## implementation paused)"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_openspec_archive_change_skill_md",
+      "community": 10,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "code:bash (mkdir -p openspec/changes/archive)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L71",
+      "id": "openspec_archive_change_skill_codeblock_1",
+      "community": 10,
+      "norm_label": "code:bash (mkdir -p openspec/changes/archive)"
+    },
+    {
+      "label": "code:bash (mv openspec/changes/<name> openspec/changes/archive/YYYY-MM-)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L81",
+      "id": "openspec_archive_change_skill_codeblock_2",
+      "community": 10,
+      "norm_label": "code:bash (mv openspec/changes/<name> openspec/changes/archive/yyyy-mm-)"
+    },
+    {
+      "label": "code:block3 (## Archive Complete)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L96",
+      "id": "openspec_archive_change_skill_codeblock_3",
+      "community": 10,
+      "norm_label": "code:block3 (## archive complete)"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_openspec_explore_skill_md",
+      "community": 0,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "The Stance",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L20",
+      "id": "openspec_explore_skill_the_stance",
+      "community": 0,
+      "norm_label": "the stance"
+    },
+    {
+      "label": "What You Might Do",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L31",
+      "id": "openspec_explore_skill_what_you_might_do",
+      "community": 0,
+      "norm_label": "what you might do"
+    },
+    {
+      "label": "code:block1 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L54",
+      "id": "openspec_explore_skill_codeblock_1",
+      "community": 0,
+      "norm_label": "code:block1 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)"
+    },
+    {
+      "label": "OpenSpec Awareness",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L78",
+      "id": "openspec_explore_skill_openspec_awareness",
+      "community": 8,
+      "norm_label": "openspec awareness"
+    },
+    {
+      "label": "Check for context",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L82",
+      "id": "openspec_explore_skill_check_for_context",
+      "community": 8,
+      "norm_label": "check for context"
+    },
+    {
+      "label": "code:bash (openspec list --json)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L85",
+      "id": "openspec_explore_skill_codeblock_2",
+      "community": 8,
+      "norm_label": "code:bash (openspec list --json)"
+    },
+    {
+      "label": "When no change exists",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L94",
+      "id": "openspec_explore_skill_when_no_change_exists",
+      "community": 8,
+      "norm_label": "when no change exists"
+    },
+    {
+      "label": "When a change exists",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L101",
+      "id": "openspec_explore_skill_when_a_change_exists",
+      "community": 8,
+      "norm_label": "when a change exists"
+    },
+    {
+      "label": "What You Don't Have To Do",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L135",
+      "id": "openspec_explore_skill_what_you_don_t_have_to_do",
+      "community": 0,
+      "norm_label": "what you don't have to do"
+    },
+    {
+      "label": "Handling Different Entry Points",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L146",
+      "id": "openspec_explore_skill_handling_different_entry_points",
+      "community": 7,
+      "norm_label": "handling different entry points"
+    },
+    {
+      "label": "code:block3 (User: I'm thinking about adding real-time collaboration)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L149",
+      "id": "openspec_explore_skill_codeblock_3",
+      "community": 7,
+      "norm_label": "code:block3 (user: i'm thinking about adding real-time collaboration)"
+    },
+    {
+      "label": "code:block4 (User: The auth system is a mess)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L172",
+      "id": "openspec_explore_skill_codeblock_4",
+      "community": 7,
+      "norm_label": "code:block4 (user: the auth system is a mess)"
+    },
+    {
+      "label": "code:block5 (User: /opsx:explore add-auth-system)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L203",
+      "id": "openspec_explore_skill_codeblock_5",
+      "community": 7,
+      "norm_label": "code:block5 (user: /opsx:explore add-auth-system)"
+    },
+    {
+      "label": "code:block6 (User: Should we use Postgres or SQLite?)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L220",
+      "id": "openspec_explore_skill_codeblock_6",
+      "community": 7,
+      "norm_label": "code:block6 (user: should we use postgres or sqlite?)"
+    },
+    {
+      "label": "Ending Discovery",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L250",
+      "id": "openspec_explore_skill_ending_discovery",
+      "community": 0,
+      "norm_label": "ending discovery"
+    },
+    {
+      "label": "code:block7 (## What We Figured Out)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L261",
+      "id": "openspec_explore_skill_codeblock_7",
+      "community": 0,
+      "norm_label": "code:block7 (## what we figured out)"
+    },
+    {
+      "label": "Guardrails",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L279",
+      "id": "openspec_explore_skill_guardrails",
+      "community": 0,
+      "norm_label": "guardrails"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_openspec_propose_skill_md",
+      "community": 6,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "code:bash (openspec new change \"<name>\")",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L37",
+      "id": "openspec_propose_skill_codeblock_1",
+      "community": 6,
+      "norm_label": "code:bash (openspec new change \"<name>\")"
+    },
+    {
+      "label": "code:bash (openspec status --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L43",
+      "id": "openspec_propose_skill_codeblock_2",
+      "community": 6,
+      "norm_label": "code:bash (openspec status --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:bash (openspec instructions <artifact-id> --change \"<name>\" --json)",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L58",
+      "id": "openspec_propose_skill_codeblock_3",
+      "community": 6,
+      "norm_label": "code:bash (openspec instructions <artifact-id> --change \"<name>\" --json)"
+    },
+    {
+      "label": "code:bash (openspec status --change \"<name>\")",
+      "file_type": "document",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L83",
+      "id": "openspec_propose_skill_codeblock_4",
+      "community": 6,
+      "norm_label": "code:bash (openspec status --change \"<name>\")"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/settings.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "claude_settings_json",
+      "target": "claude_settings_hooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/settings.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "claude_settings_hooks",
+      "target": "claude_settings_hooks_pretooluse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "claude_md",
+      "target": "test001_claude_graphify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_apply_md",
+      "target": "opsx_apply_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_apply_md",
+      "target": "opsx_apply_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_apply_md",
+      "target": "opsx_apply_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_apply_md",
+      "target": "opsx_apply_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/apply.md",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_apply_md",
+      "target": "opsx_apply_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_archive_md",
+      "target": "opsx_archive_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_archive_md",
+      "target": "opsx_archive_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_archive_md",
+      "target": "opsx_archive_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_archive_md",
+      "target": "opsx_archive_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_archive_md",
+      "target": "opsx_archive_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/archive.md",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_archive_md",
+      "target": "opsx_archive_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_explore_md",
+      "target": "opsx_explore_the_stance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_explore_md",
+      "target": "opsx_explore_what_you_might_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_explore_md",
+      "target": "opsx_explore_openspec_awareness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_explore_md",
+      "target": "opsx_explore_what_you_don_t_have_to_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_explore_md",
+      "target": "opsx_explore_ending_discovery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_explore_md",
+      "target": "opsx_explore_guardrails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "opsx_explore_what_you_might_do",
+      "target": "opsx_explore_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "opsx_explore_openspec_awareness",
+      "target": "opsx_explore_check_for_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "opsx_explore_openspec_awareness",
+      "target": "opsx_explore_when_no_change_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "opsx_explore_openspec_awareness",
+      "target": "opsx_explore_when_a_change_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/explore.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "opsx_explore_check_for_context",
+      "target": "opsx_explore_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_propose_md",
+      "target": "opsx_propose_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_propose_md",
+      "target": "opsx_propose_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_propose_md",
+      "target": "opsx_propose_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/commands/opsx/propose.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "claude_commands_opsx_propose_md",
+      "target": "opsx_propose_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_apply_change_skill_md",
+      "target": "openspec_apply_change_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_apply_change_skill_md",
+      "target": "openspec_apply_change_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_apply_change_skill_md",
+      "target": "openspec_apply_change_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_apply_change_skill_md",
+      "target": "openspec_apply_change_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-apply-change/SKILL.md",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_apply_change_skill_md",
+      "target": "openspec_apply_change_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_archive_change_skill_md",
+      "target": "openspec_archive_change_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_archive_change_skill_md",
+      "target": "openspec_archive_change_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-archive-change/SKILL.md",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_archive_change_skill_md",
+      "target": "openspec_archive_change_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_explore_skill_md",
+      "target": "openspec_explore_skill_the_stance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_explore_skill_md",
+      "target": "openspec_explore_skill_what_you_might_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_explore_skill_md",
+      "target": "openspec_explore_skill_openspec_awareness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_explore_skill_md",
+      "target": "openspec_explore_skill_what_you_don_t_have_to_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_explore_skill_md",
+      "target": "openspec_explore_skill_handling_different_entry_points",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L250",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_explore_skill_md",
+      "target": "openspec_explore_skill_ending_discovery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L279",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_explore_skill_md",
+      "target": "openspec_explore_skill_guardrails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_what_you_might_do",
+      "target": "openspec_explore_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_openspec_awareness",
+      "target": "openspec_explore_skill_check_for_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_openspec_awareness",
+      "target": "openspec_explore_skill_when_no_change_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_openspec_awareness",
+      "target": "openspec_explore_skill_when_a_change_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_check_for_context",
+      "target": "openspec_explore_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_handling_different_entry_points",
+      "target": "openspec_explore_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_handling_different_entry_points",
+      "target": "openspec_explore_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L203",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_handling_different_entry_points",
+      "target": "openspec_explore_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_handling_different_entry_points",
+      "target": "openspec_explore_skill_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-explore/SKILL.md",
+      "source_location": "L261",
+      "weight": 1.0,
+      "source": "openspec_explore_skill_ending_discovery",
+      "target": "openspec_explore_skill_codeblock_7",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_propose_skill_md",
+      "target": "openspec_propose_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_propose_skill_md",
+      "target": "openspec_propose_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_propose_skill_md",
+      "target": "openspec_propose_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/openspec-propose/SKILL.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "claude_skills_openspec_propose_skill_md",
+      "target": "openspec_propose_skill_codeblock_4",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
